@@ -1,0 +1,20 @@
+dev:
+  api_base: "http://localhost:8000"
+  api_headers: { Authorization: "Bearer dev-token" }
+  web_browser: chromium
+  web_headless: true
+  appium_server: "http://localhost:4723/wd/hub"
+  app_caps:
+    platformName: Android
+    automationName: UiAutomator2
+    deviceName: emulator-5554
+    appPackage: com.example
+    appActivity: .MainActivity
+  db_dsn: "sqlite+pysqlite:///./dev.db"
+
+prod:
+  api_base: "https://api.example.com"
+  api_headers: {}
+  web_browser: chromium
+  web_headless: true
+  db_dsn: "postgresql+psycopg://user:pass@db:5432/app"
