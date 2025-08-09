@@ -1,0 +1,12 @@
+version: "3.8"
+services:
+  autoassure:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./:/app
+    environment:
+      - TZ=Asia/Shanghai
+    command: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+  # Optionally add Appium and Playwright services as needed.

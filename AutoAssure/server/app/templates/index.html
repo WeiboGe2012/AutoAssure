@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AutoAssure</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+  </head>
+  <body>
+    <main class="container">
+      <h1>AutoAssure</h1>
+      <p>轻量化自动化测试平台（API / Web / App / DB / 文件上传 / Mock）。</p>
+
+      <article>
+        <h3>环境管理</h3>
+        <p>使用 <code>PUT /api/environments/{name}</code> 管理环境配置（YAML 存储）。</p>
+      </article>
+
+      <article>
+        <h3>用例执行</h3>
+        <p>调用 <code>POST /api/runner/run</code>，传入 flow JSON/YAML（包含 env 和 steps）。</p>
+      </article>
+
+      <article>
+        <h3>Mock 系统</h3>
+        <p>通过 <code>/api/mocks</code> 管理规则，在 <code>/mock/*</code> 下访问生效。</p>
+      </article>
+
+      <article>
+        <h3>文件上传</h3>
+        <p>端点：<code>POST /api/files/upload</code></p>
+      </article>
+
+      <footer>
+        <p>接口文档：<a href="/docs">/docs</a></p>
+      </footer>
+    </main>
+  </body>
+</html>

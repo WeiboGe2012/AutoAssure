@@ -1,0 +1,16 @@
+env: dev
+steps:
+  - type: api
+    method: GET
+    path: /mock/hello
+  - type: web
+    actions:
+      - action: goto
+        url: https://example.com
+      - action: assert_text
+        selector: h1
+        text: Example Domain
+  - type: db
+    sql: "SELECT 1 as one"
+  - type: wait
+    seconds: 1
